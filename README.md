@@ -1,5 +1,7 @@
 # Freedom of Information Legal Analysis / 政府資訊公開法制研究
 
+[![License: CC BY-NC-SA 4.0](https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
 ## Author
 
 Ting-Jhen Jiang
@@ -124,6 +126,32 @@ The following indicators from `indicators.xlsx` are not yet analyzed in depth in
 - **Part 5. Appeals（救濟）**：Indicator 45（救濟免費且無須強制律師代理）、Indicator 46（廣泛之外部救濟事由，含形式、行政怠惰、逾期、超收費用等）。
 - **Part 6. Sanctions & Protections（制裁與保護）**：Indicator 50（故意妨礙資訊權與未授權銷毀資料之制裁）、Indicator 51（系統性怠於公開機關之導正機制）、Indicator 52（善意執行職權／公開之免責）、Indicator 53（吹哨者保護）。
 - **Part 7. Promotional Measures（推廣措施）**：Indicators 54–61（專責資訊官、中央推廣機關、公眾意識宣導、紀錄管理最低標準、文件清冊公開、公務員培訓、機關年度統計報告、向國會提出綜合報告）。
+
+---
+
+## License & Citation / 授權與引用聲明
+
+© 2026 Ting-Jhen Jiang. Unless otherwise noted, the original text, analysis, tables, and diagrams in this repository are licensed under the **[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/)**. See the [LICENSE](LICENSE) file for details.
+
+Any use, distribution, translation, or adaptation of this work must comply with the following terms:
+1. **Attribution (BY)**: Give appropriate credit using the following citation, provide a link to the license, and indicate if changes were made:
+   > Ting-Jhen Jiang (2026), *Freedom of Information Legal Analysis*, https://github.com/tingjhenjiang/freedom_of_information_legal_analysis
+2. **NonCommercial (NC)**: You may **not** use the material for commercial purposes without separate prior written permission from the author.
+3. **ShareAlike (SA)**: All adapted, derivative, or downstream redistributed material must be released under the **same license (`CC BY-NC-SA 4.0`)**.
+
+*Third-party content*: Statutes, judicial decisions, cited scholarly works, and Global RTI Rating indicator texts/data remain subject to their respective rights holders or public-domain status and are not covered by this license.
+
+---
+
+© 2026 Ting-Jhen Jiang。除另有註明外，本儲存庫中之原創文字、分析、表格與圖表均採用**[創用 CC 姓名標示—非商業性—相同方式分享 4.0 國際授權條款（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant)**授權。詳見 [LICENSE](LICENSE) 檔案。
+
+任何利用、散布、翻譯或改作，均須遵守下列條件：
+1. **姓名標示（BY）**：所有利用人均須以下列格式標示出處，附上授權條款連結，並註明是否有修改：
+   > Ting-Jhen Jiang (2026), *Freedom of Information Legal Analysis*, https://github.com/tingjhenjiang/freedom_of_information_legal_analysis
+2. **非商業性（NC）**：未經作者另行書面授權，**不得**將本專案內容用於商業用途。
+3. **相同方式分享（SA）**：所有利用人與再次利用者就改作或衍生著作，均須採用**同等條款（`CC BY-NC-SA 4.0`）**釋出。
+
+*第三方內容聲明*：本專案所引用之法規、法院判決、他人學術著作及 Global RTI Rating 指標內容與數據，仍分別受其原權利人或公有領域狀態規範，不納入上述授權範圍。
 
 ---
 
