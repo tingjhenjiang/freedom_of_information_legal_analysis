@@ -1,5 +1,9 @@
 # Freedom of Information Legal Analysis / 政府資訊公開法制研究
 
+## Author
+
+Ting-Jhen Jiang
+
 ## Project Background
 
 Based on prior experiences exercising the right to freedom of information in Taiwan, this project provides legal analysis of key freedom of information (FOI) / right to information (RTI) issues from the perspectives of comparative law, information science, economics, and international human rights law.
